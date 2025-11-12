@@ -1,0 +1,4 @@
+Lapiz HB;Escritura;120
+Cuaderno;Papeles;300
+Saca Punta;Escritorio;10
+Tijeras;Escritorio;200
